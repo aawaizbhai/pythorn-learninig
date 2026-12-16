@@ -1,7 +1,7 @@
 # countdown timer program
 import time
 
-my_time = int(input("Enter the time is seconds: "))
+my_time = int(input("Enter the time in seconds: "))
 
 for x in range(my_time, 0, -1):
     seconds = x % 60
